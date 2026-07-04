@@ -1,0 +1,14 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "Multi-agent research assistant on MCP + Claude Agent SDK, with a first-class eval harness"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "Anthony Munene" }]
+dependencies = [
+    "claude-agent-sdk",
+]
+
+[dependency-groups]
+dev = []
